@@ -64,6 +64,7 @@ class TestAccount(unittest.TestCase):
         self.assertEqual(account.address, fake_account.address)
         self.assertEqual(account.phone_number, fake_account.phone_number)
         self.assertEqual(account.date_joined, fake_account.date_joined)
+        self.assertIn(fake_account.name, repr(account))
 
     def test_add_a_account(self):
         """It should Create an account and add it to the database"""
